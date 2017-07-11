@@ -1,0 +1,4 @@
+     Oracle database is compatible to all operating system with different versions and features for business holders. First of all you need to understand the basic requirements of your business that will help you to identify the framework needed. If interested to consolidate your knowledge on Oracle frameworks and different modules request for a demo today.
+Oracle Online Training at S & M consultant is very strong and available with different modules like Oracle ADF Online Training, Oracle SOA Online Training, Oracle Webcenter online Training, Oracle AIA Online Training, Oracle BPM Online Training etc. 
+     If you are interested to be a professional in Oracle language give a call on +1 650 585 2312 Oracle Online Training at S & M consultant for fresher’s and experienced according to their requirement. Subscribe for a demo today at http://smconsultant.com/.
+
